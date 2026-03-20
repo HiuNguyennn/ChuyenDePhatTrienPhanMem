@@ -4,4 +4,4 @@
 - Phạm Nguyễn Hải Huy  - 1721030799
 - Mai Hồ Tiến Lốc
 - Lê Đức Huy
-- Lê Quốc Kỳ
+- Lê Quốc Kỳ - 1721030848
